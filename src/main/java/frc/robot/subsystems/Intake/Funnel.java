@@ -1,4 +1,4 @@
-package frc.robot.subsystems.Intake;
+ /* package frc.robot.subsystems.Intake;
 
 import static edu.wpi.first.units.Units.Amps;
 
@@ -15,7 +15,7 @@ import frc.robot.Constants.IntakeConstants;
 
 public class Funnel extends SubsystemBase {
 
-    // Idk what variables 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🍅
+    // Idk what variables 🔥🔥🔥🔥🔥🔥🔥🔥🔥🔥🍅 yay yippeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee
 
     private final TalonFX funnelMotor; // Spark Flex Spins
     private final TalonFXConfiguration funnelMotorConfig;
