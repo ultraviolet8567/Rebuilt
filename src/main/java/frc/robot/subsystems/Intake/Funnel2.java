@@ -19,22 +19,22 @@ public class Funnel2 {
     public Funnel2() {
        funnel = new TalonFX(CAN.kFunnelPort);
        funnelConfig = new TalonFXConfiguration();
-funnelMotor = new TalonFX(CAN.kFunnelPort);
-        funnelMotorConfig = new TalonFXConfiguration();
-        funnelMotorConfig.withCurrentLimits(
+funnel = new TalonFX(CAN.kFunnelPort);
+        funnelConfig = new TalonFXConfiguration();
+        funnelConfig.withCurrentLimits(
                 new CurrentLimitsConfigs()
                         .withStatorCurrentLimit(Amps.of(40))
                         .withStatorCurrentLimitEnable(true));
-        funnelMotorConfig.withMotorOutput(
+        funnelConfig.withMotorOutput(
                 new MotorOutputConfigs()
                         .withInverted(InvertedValue.Clockwise_Positive)
                         .withNeutralMode(NeutralModeValue.Brake));
 
-        funnelMotor.getConfigurator().apply(funnelMotorConfig);
+        funnel.getConfigurator().apply(funnelConfig);
     }
 
     public void setFunnelVoltage(double voltage) {
-        voltage = mathUtil.clamp(voltage, -IntakeConstants.kFunnelVoltage, IntakeConstants.kFunnelVoltage)
+        voltage = MathUtil.clamp(voltage, -IntakeConstants.kFunnelVoltage, IntakeConstants.kFunnelVoltage)
         voltage *= IntakeConstants.kFunnelInverted ? 1 : -1;
         setFunnelVoltage(voltage);
     }
